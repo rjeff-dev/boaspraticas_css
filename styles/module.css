@@ -1,0 +1,16 @@
+.produto {
+    padding: 8px;
+}
+
+.produto__imagem {
+    width: 100%;
+}
+
+.produto__nome {
+    font-size: 1.2em;
+    margin: 8px 0;
+}
+
+.produto__descricao {
+    color: gray;
+}
